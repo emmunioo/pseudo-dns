@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "generatedAt": 1795623070556,
+  "version": 3,
+  "generatedAt": 1796919546236,
   "servers": [
     {
       "name": "default.lewyt",
@@ -10,5 +10,6 @@
       "added": 1795623070556,
       "updated": 1795623070556
     }
-  ]
+  ],
+  "quarantine": []
 }
